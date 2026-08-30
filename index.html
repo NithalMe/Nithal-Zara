@@ -263,7 +263,7 @@
       <div class="card">
         <div class="tag">Nikkah</div>
         <div class="date">Sat, 19 Sept 2026</div>
-        <div class="time">4:00 PM onwards</div>
+        <div class="time">4:45 PM onwards<br>Reception from 6:30 PM onwards</div>
         <hr class="divider">
         <div class="venue-label">Venue</div>
         <div class="venue">1955 Vintage Auditorium</div>
@@ -271,9 +271,9 @@
         <a class="directions" href="https://www.google.com/maps/search/?api=1&amp;query=1955+Vintage+Auditorium%2C+Calicut%2C+Kerala" target="_blank" rel="noopener">Get directions →</a>
       </div>
       <div class="card">
-        <div class="tag">Reception</div>
+        <div class="tag">Daawat</div>
         <div class="date">Thu, 24 Sept 2026</div>
-        <div class="time">12:00 PM onwards</div>
+        <div class="time">12:30 PM onwards</div>
         <hr class="divider">
         <div class="venue-label">Venue</div>
         <div class="venue">Kalyan Mandap</div>
@@ -305,7 +305,7 @@ function main(){
   (function setupCountdown(){
     var el = document.getElementById('countdown');
     if (!el) return;
-    var target = new Date('2026-09-19T16:00:00+05:30').getTime(); // Nikkah, IST
+    var target = new Date('2026-09-19T16:45:00+05:30').getTime(); // Nikkah, IST
     var dEl = document.getElementById('cd-d'), hEl = document.getElementById('cd-h'),
         mEl = document.getElementById('cd-m'), sEl = document.getElementById('cd-s');
     function pad(n){ return String(n).length < 2 ? '0' + n : String(n); }
@@ -330,3 +330,4 @@ main();
 </script>
 </body>
 </html>
+
