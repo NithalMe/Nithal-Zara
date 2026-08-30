@@ -339,14 +339,12 @@
 
 <!--
   MUSIC SETUP:
-  1. Upload your audio file to this same GitHub repo (root folder is simplest),
-     e.g. name it "music.mp3".
-  2. Make sure the src below matches the exact filename you uploaded
-     (case-sensitive on most hosts, including Vercel).
-  3. That's it — Vercel will serve it automatically once you commit + push.
+  The audio file is served from this same GitHub repo as music.mp3.mpeg
+  (that's the filename it uploaded as). If you ever re-upload under a
+  different name, update the src below to match exactly (case-sensitive).
 -->
 <audio id="bgm" loop preload="none">
-  <source src="music.mp3" type="audio/mpeg">
+  <source src="music.mp3.mpeg" type="audio/mpeg">
 </audio>
 
 <button class="music-toggle no-print paused" id="musicToggle" aria-label="Play background music" aria-pressed="false">
